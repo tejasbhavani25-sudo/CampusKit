@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusKit - Student Toolkit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>CampusKit 🎓</h1>
+    <p>Your Smart Student Toolkit</p>
+</header>
+
+<main>
+    <h2>Welcome to CampusKit!</h2>
+    <p>Everything you need for smarter studying.</p>
+
+    <section class="tools">
+        <div class="card">
+            <h3>📊 CGPA Calculator</h3>
+            <p>Calculate your SGPA and CGPA.</p>
+            <button onclick="showCalculator()">Open Calculator</button>
+        </div>
+
+        <div class="card">
+            <h3>📅 Attendance Calculator</h3>
+            <p>Track your attendance percentage.</p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Exam Preparation</h3>
+            <p>Find notes and important questions.</p>
+        </div>
+
+        <div class="card">
+            <h3>📄 Study Resources</h3>
+            <p>Access learning materials.</p>
+        </div>
+    </section>
+
+    <section id="calculator" class="card" hidden>
+        <h2>SGPA Calculator</h2>
+        <p>Enter your subject credits and grade points.</p>
+
+        <div id="subjects">
+            <div class="subject">
+                <input type="text" placeholder="Subject name">
+                <input type="number" placeholder="Credits" min="1">
+                <input type="number" placeholder="Grade points" min="0" max="10" step="0.1">
+            </div>
+        </div>
+
+        <button onclick="addSubject()">+ Add Subject</button>
+        <button onclick="calculateSGPA()">Calculate SGPA</button>
+
+        <h3 id="result"></h3>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 CampusKit | Made for Students</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
