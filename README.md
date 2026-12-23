@@ -1,0 +1,2 @@
+# CampusKit
+Students productivity toolkit
